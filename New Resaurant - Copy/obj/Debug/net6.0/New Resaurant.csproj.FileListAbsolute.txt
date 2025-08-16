@@ -1,0 +1,30 @@
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\New Resaurant.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\New Resaurant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\New Resaurant.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\New Resaurant.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\New Resaurant.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\bin\Debug\net6.0\New Resaurant.exe
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\bin\Debug\net6.0\New Resaurant.deps.json
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\bin\Debug\net6.0\New Resaurant.runtimeconfig.json
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\bin\Debug\net6.0\New Resaurant.dll
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\bin\Debug\net6.0\New Resaurant.pdb
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\New Resaurant.dll
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\refint\New Resaurant.dll
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\New Resaurant.pdb
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\New Resaurant.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Desktop\New Resaurant\obj\Debug\net6.0\ref\New Resaurant.dll
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\bin\Debug\net6.0\New Resaurant.exe
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\bin\Debug\net6.0\New Resaurant.deps.json
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\bin\Debug\net6.0\New Resaurant.runtimeconfig.json
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\bin\Debug\net6.0\New Resaurant.dll
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\bin\Debug\net6.0\New Resaurant.pdb
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\New Resaurant.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\New Resaurant.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\New Resaurant.AssemblyInfoInputs.cache
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\New Resaurant.AssemblyInfo.cs
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\New Resaurant.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\New Resaurant.dll
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\refint\New Resaurant.dll
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\New Resaurant.pdb
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\New Resaurant.genruntimeconfig.cache
+C:\Users\DELL\OneDrive\Desktop\New Resaurant - Copy\obj\Debug\net6.0\ref\New Resaurant.dll

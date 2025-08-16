@@ -1,0 +1,42 @@
+using ResautantApp.Entity;
+
+namespace RestaurantApp.Manager
+{
+    public class UserManager
+    {
+        private readonly List<User> _users = new List<User>();
+        public user CurrentUser{get; private set;}
+
+        public void SignUp(string username , string passowrd)
+        {
+            if(_users.Exist(u => U.Username ==username))
+            throw new Exception ("Username already exists")
+            =user.Add(new User(username , passowrd));
+        }
+
+        public bool Login(string username ,string password)
+        {
+            CurrentUser = _users.Find(u =>
+            u.Username == username &&
+            u.password == password);
+
+            return CurrentUser != null;
+        }
+        public void logout() => CurrentUser = null;
+
+        public void Deposit(decimal amount)
+        {
+            if (amount <= 0)
+            {
+                Console.WriteLine("Invalid , Amount most be greater than 0");
+            }
+            else
+            {
+                Console.WriteLine("Success");
+            }
+
+            CurrentUser.Balance += amount;
+
+        }
+    }
+}

@@ -1,0 +1,17 @@
+using ResaurantApp.Entities;
+namespace ResaurantApp
+
+{
+    public class Customer : BaseEntity
+    {
+        public string Food;
+        public DateTime OrderTime { get; } = DateTime.Now;
+
+        public decimal Totalcost => FoodItem.Price;
+
+        public Customer(string food)
+        {
+            Food = food;
+        }
+    }
+}

@@ -1,0 +1,16 @@
+namespace ResaurantApp
+{
+    public class Account : BaseEntity
+    {
+        public string Username;
+        public string Password;
+        public string Balance;
+
+        public Account(string Username, string Password, string Balance)
+        {
+            Username = username;
+            Password = password;
+            Balance = Balance;
+        }
+    }
+}

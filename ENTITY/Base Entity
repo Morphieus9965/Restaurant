@@ -1,0 +1,16 @@
+namespace RestaurantApp.Entities
+{
+    public abstract class BaseEntity
+    {
+        public int Id;
+        public string Name;
+        public string price;
+        public BaseEntity(int Id, string Name, decimal price)
+        {
+            Id = id;
+            Name = name;
+            Price = price;
+
+        }
+    }
+}

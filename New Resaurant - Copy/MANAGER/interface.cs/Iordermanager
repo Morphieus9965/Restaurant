@@ -1,0 +1,15 @@
+public class OrderManager
+{
+    public Order CreateOrder(Food food)
+    {
+        return new Order(food);
+    }
+
+    public void ProcessOrder(User user, Order order)
+    {
+        if (user.Balance < order.FoodItem.Price)
+            throw new Exception("Insufficient funds");
+        user.Balance -= order.FoodItem.Price;
+        user.OrderHistory.Add(order);
+    }
+}
